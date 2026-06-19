@@ -2,6 +2,13 @@
 
 GestureOS Controller is a Python desktop application that converts webcam hand gestures into operating system actions using OpenCV, MediaPipe, PyAutoGUI, SQLite, and a Tkinter dashboard.
 
+## Download the Application
+
+Download the latest packaged macOS application from the
+[GitHub Releases page](https://github.com/manoharreddy21/finger-gesture-screen-navigation-application/releases/latest).
+After opening it, grant GestureOS Camera and Accessibility access in macOS
+System Settings so it can detect gestures and control the pointer.
+
 ## Quick Start
 
 MediaPipe support can lag behind the newest Python release. If your system Python is 3.14, create a Python 3.11 or 3.12 virtual environment for best results.
