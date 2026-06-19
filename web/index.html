@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#070b14" />
+    <title>GestureOS Web</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <aside class="camera-panel" aria-label="Gesture camera">
+      <div class="camera-heading">
+        <span><i class="status-dot"></i> Gesture camera</span>
+        <strong id="cameraStatus">Waiting</strong>
+      </div>
+      <div class="camera-stage">
+        <video id="camera" autoplay playsinline muted></video>
+        <canvas id="landmarks"></canvas>
+      </div>
+      <p id="gestureStatus">Select “Start camera” to begin</p>
+    </aside>
+
+    <main>
+      <nav>
+        <a class="brand" href="#home">GestureOS <span>Web</span></a>
+        <a href="#how-it-works">How it works</a>
+        <a href="https://github.com/manoharreddy21/finger-gesture-screen-navigation-application/releases/latest">Desktop app</a>
+      </nav>
+
+      <section class="hero" id="home">
+        <div class="eyebrow">Touch-free web navigation</div>
+        <h1>Your hand is<br />the pointer.</h1>
+        <p>
+          Move your index finger to guide the on-screen cursor. Quickly pinch
+          your thumb and index finger twice to open a link.
+        </p>
+        <div class="actions">
+          <button id="startCamera">Start camera</button>
+          <a class="secondary" href="#gesture-links">Try gesture links</a>
+        </div>
+        <p class="privacy">Camera frames stay in your browser and are never uploaded.</p>
+      </section>
+
+      <section class="instructions" id="how-it-works">
+        <article><b>01</b><h2>Allow camera</h2><p>Use one hand in a well-lit area.</p></article>
+        <article><b>02</b><h2>Point</h2><p>Move your index finger around the screen.</p></article>
+        <article><b>03</b><h2>Double pinch</h2><p>Pinch twice quickly over a link to open it.</p></article>
+      </section>
+
+      <section class="link-lab" id="gesture-links">
+        <div>
+          <div class="eyebrow">Gesture link lab</div>
+          <h2>Try it here</h2>
+          <p>Place the blue cursor over a card and double pinch.</p>
+        </div>
+        <div class="cards">
+          <a href="https://github.com/manoharreddy21/finger-gesture-screen-navigation-application">
+            <span>Source code</span><strong>Open GitHub →</strong>
+          </a>
+          <a href="https://github.com/manoharreddy21/finger-gesture-screen-navigation-application/releases/latest">
+            <span>Full computer control</span><strong>Get desktop app →</strong>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <div id="gestureCursor" aria-hidden="true"><span></span></div>
+    <div id="message" role="status" aria-live="polite"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
